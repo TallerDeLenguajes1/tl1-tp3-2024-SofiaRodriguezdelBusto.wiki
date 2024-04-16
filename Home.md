@@ -1,0 +1,11 @@
+Welcome to the tl1-tp3-2024-SofiaRodriguezdelBusto wiki!
+##### Pregunta 6
+
+Una wiki es una sección que provee github para que guardar documentación e infomación sobre el proyecto que se desarrolla en nuestro repositorio. La wiki nos permite compartir contenido extenso sobre nuestro repositorio sobre cómo funciona, cómo usarlo, su organización, entre otras. A diferencia del archivo readme, que indica rápida y brevemente en qué consiste el repositorio, la wiki provee información más detallada sobre su funcionamiento y manejo. 
+
+Para crear la wiki, basta con entrar al repositorio y dirigirse a la pestaña wiki. Allí aparece la opción de crear una nueva página para la wiki. Seleccionamos esta opción y luego, sólo queda agregar el contenido que deseamos. 
+
+##### Pregunta 7
+
+La memoria dinámica es aquella que se solicita y asigna durante el tiempo de ejecución mediante el uso de punteros. Para poder utilizarla, se necesita conocer la cantidad de memoria que se quiere solicitar al heap. Para ello es necesario conocer los datos. Lo que nos permite el uso de la memoria dinámica es que podemos adaptar mejor nuestros programas a los datos, optimizando el uso de memoria. Por ejemplo, si no conocemos la cantidad de elementos de un arreglo, en lugar de asignarle una dimensión de un arreglo grande para no tener problemas en la ejecución y utilizar más memoria de la requerida, podemos utilizar punteros. Una vez que se nos presentan los datos y conocemos el tamaño del arreglo, con el puntero y la función malloc podemos crear el arreglo del tamaño requerido y optimizar el uso de memoria. Es importante liberar la memoria utilizada dinámicamente porque de lo contrario, al terminar el programa la información seguirá almacenada en la memoria pero perderemos la dirección que nos permite acceder a ella.
+La memoria estática es aquella que asignamos antes de ejecutar el programa, en el momento de la compilación. Es decir que nosotros creamos un espacio en memoria para almacenar un dato que aún no conocemos. Esto puede resultar incoveniente ya que no se adaptará ae memoria no se adecúe de manera correcta y eficientes a los datos. Los objetos que se crean con memoria estática se crean durante la compilación y se eliminan al terminar la ejecución. El uso de la memoria estática se utiliza para manejar variables estáticas, variables globales, etc.
